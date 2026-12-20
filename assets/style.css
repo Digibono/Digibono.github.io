@@ -51,3 +51,5 @@ main { position: relative; top: -40px; padding-bottom: 16px; }
 
 @media (max-width: 760px) { .pixels { opacity: .25; right: -80px; } }
 .lk .ini-ink { background: var(--ink); font-family: var(--en); }
+.lk .ini-logo { background: #fff; border: 1.5px solid var(--line); padding: 4px; }
+.lk .ini-logo img { width: 100%; height: 100%; object-fit: contain; }
