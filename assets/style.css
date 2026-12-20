@@ -1,35 +1,52 @@
-/* デジボノ アカウント一覧（デジボノ支援事例サイトと同じ紺・コーラル・ミント） */
+/* デジボノ アカウント一覧（ロゴのチャコール＋オレンジ、{ } とピクセルのモチーフ） */
 :root {
-  --navy: #23223d; --navy-2: #3a3862; --coral: #c8442b; --coral-soft: #ff6b4a;
-  --mint-soft: #35c6a0; --panel: #f4f3fa; --line: #e4e2ee; --text: #23223d; --muted: #5c5a72;
-  --font: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --ink: #2a2e30; --orange: #f46530; --orange-text: #b8461c;
+  --paper: #f6f6f4; --line: #d5d7d8; --muted: #5b6064;
+  --jp: "Noto Sans JP", "Hiragino Sans", sans-serif; --en: "Roboto", "Noto Sans JP", sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: var(--font); color: var(--text); background: #fff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
-a { color: var(--coral); }
-.wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
-.site-head { border-bottom: 1px solid var(--line); }
-.site-head .wrap { display: flex; align-items: center; min-height: 64px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: var(--navy); text-decoration: none; }
-.brand span { color: var(--coral); }
-.hero { background: var(--navy); color: #f5f3ff; position: relative; overflow: hidden; }
-.hero i { position: absolute; border-radius: 50%; }
-.hero i:nth-child(1) { width: 420px; height: 420px; right: -120px; top: -180px; background: var(--navy-2); }
-.hero i:nth-child(2) { width: 150px; height: 150px; right: 96px; bottom: -60px; background: var(--coral-soft); }
-.hero .wrap { position: relative; padding: 64px 0 80px; }
-.eyebrow { margin: 0 0 10px; font-weight: 700; font-size: 13px; letter-spacing: .14em; color: var(--mint-soft); }
-.hero h1 { margin: 0 0 14px; font-size: clamp(28px, 4.4vw, 44px); line-height: 1.3; }
-.hero p { margin: 0; max-width: 720px; color: #d9d7ea; }
-main { position: relative; top: -32px; padding-bottom: 40px; }
-.card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: 0 6px 24px rgba(35,34,61,.06); }
-.card h2 { margin: 0 0 4px; font-size: 22px; }
-.sub { margin: 0 0 20px; font-size: 14px; color: var(--muted); }
+body { margin: 0; font-family: var(--jp); color: var(--ink); background: #fff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+a { color: var(--orange-text); }
+.wrap { width: min(1120px, 100% - 32px); margin-inline: auto; }
+
+.site-head { border-bottom: 1px solid #e6e7e8; }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; min-height: 72px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand img { height: 40px; width: auto; }
+.brand .name { display: flex; flex-direction: column; line-height: 1.2; }
+.brand .jp { font-size: 20px; letter-spacing: .08em; }
+.brand .en { font-family: var(--en); font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--orange-text); }
+.tag { font-family: var(--en); font-size: 13px; font-weight: 500; border: 1.5px solid var(--ink); border-radius: 4px; padding: 6px 14px; }
+
+.hero { position: relative; overflow: hidden; background: var(--paper); }
+.pixels { position: absolute; right: 7%; top: 34px; width: 340px; height: 260px; }
+.pixels i { position: absolute; background: var(--ink); }
+.pixels i.o { background: var(--orange); }
+.hero .wrap { position: relative; padding: 64px 0 96px; }
+.eyebrow { margin: 0 0 12px; font-family: var(--en); font-weight: 700; font-size: 13px; letter-spacing: .16em; color: var(--orange-text); }
+.hero h1 { margin: 0 0 16px; font-size: clamp(22px, 4.6vw, 46px); line-height: 1.3; font-weight: 500; letter-spacing: .04em; display: flex; align-items: center; gap: .3em; white-space: nowrap; }
+.hero h1 .br { font-family: var(--en); font-weight: 500; font-size: 1.4em; line-height: 1; }
+.hero p.lead { margin: 0; max-width: 600px; color: #4a4f52; }
+
+main { position: relative; top: -40px; padding-bottom: 16px; }
+.panel { background: #fff; border: 1.5px solid var(--ink); border-radius: 6px; padding: 32px; }
+.panel-head { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+.panel-head::before { content: ""; width: 14px; height: 14px; background: var(--orange); }
+.panel h2 { margin: 0; font-size: 22px; }
+.sub { margin: 0 0 24px; font-size: 14px; color: var(--muted); }
 .links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
-.lk { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--text); background: var(--panel); border: 1px solid var(--panel); border-radius: 16px; padding: 18px 20px; transition: transform .15s, box-shadow .15s, border-color .15s; }
-.lk:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(35,34,61,.12); border-color: var(--coral-soft); color: var(--text); }
-.lk:focus-visible { outline: 3px solid var(--coral-soft); outline-offset: 2px; }
-.lk .dot { width: 48px; height: 48px; flex: none; border-radius: 50%; background: #e18592; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 20px; }
+.lk { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 6px; padding: 18px 20px; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.lk:hover { transform: translateY(-2px); box-shadow: 0 10px 0 -4px var(--orange); border-color: var(--ink); color: var(--ink); }
+.lk:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.lk .ini { width: 52px; height: 52px; flex: none; background: #b83b52; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 22px; border-radius: 4px; }
 .lk .txt { flex: 1; min-width: 0; }
 .lk b { display: block; font-size: 18px; }
 .lk small { display: block; font-size: 14px; color: var(--muted); }
-.foot { background: var(--navy); color: #c9c7de; font-size: 13px; padding: 24px 0; }
+
+.foot { background: var(--ink); color: var(--line); font-size: 13px; }
+.foot .wrap { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 24px 0; }
+.foot .dots { display: flex; gap: 4px; }
+.foot .dots i { width: 8px; height: 8px; background: var(--orange); }
+.foot .dots i:nth-child(2) { background: #fff; }
+
+@media (max-width: 760px) { .pixels { opacity: .25; right: -80px; } }
