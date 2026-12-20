@@ -50,3 +50,4 @@ main { position: relative; top: -40px; padding-bottom: 16px; }
 .foot .dots i:nth-child(2) { background: #fff; }
 
 @media (max-width: 760px) { .pixels { opacity: .25; right: -80px; } }
+.lk .ini-ink { background: var(--ink); font-family: var(--en); }
